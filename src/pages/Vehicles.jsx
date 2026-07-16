@@ -60,9 +60,13 @@ const Vehicles = () => {
   };
 
   const handleSearch = () => {
-    setSearch(searchInput);
-    setStatusFilter(statusInput);
-    setCurrentPage(0);
+    if (currentPage === 0 && search === searchInput && statusFilter === statusInput) {
+      fetchVehicles(0);
+    } else {
+      setSearch(searchInput);
+      setStatusFilter(statusInput);
+      setCurrentPage(0);
+    }
   };
 
   const handleInputChange = (e) => {

@@ -51,8 +51,12 @@ const Users = () => {
   };
 
   const handleSearch = () => {
-    setPage(0);
-    setSearch(searchInput);
+    if (page === 0 && search === searchInput) {
+      fetchUsers();
+    } else {
+      setPage(0);
+      setSearch(searchInput);
+    }
   };
 
   const openModal = (user = null) => {

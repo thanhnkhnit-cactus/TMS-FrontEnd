@@ -66,8 +66,9 @@ const AdminLayout = () => {
         <nav className="flex-1 overflow-y-auto overflow-x-hidden scrollbar-thin">
           <NavItem to="/dashboard" icon={LayoutDashboard}>Dashboard</NavItem>
           <NavItem to="/orders" icon={Package} required="ORDER_READ">Quản lý Đơn</NavItem>
-          <NavItem to="/trip-management" icon={Truck} required="TRIP_READ">Quản lý Chuyến xe</NavItem>
-          <NavItem to="/trips" icon={Truck} required="TRIP_READ">Điều phối Xe</NavItem>
+          <NavItem to="/locations" icon={Package} required="LOCATION_READ">Địa điểm Xuất hàng</NavItem>
+          {/* <NavItem to="/trip-management" icon={Truck} required="TRIP_READ">Quản lý Chuyến xe</NavItem> */}
+          {/* <NavItem to="/trips" icon={Truck} required="TRIP_READ">Điều phối Xe</NavItem> */}
           <NavItem to="/vehicles" icon={Truck} required="VEHICLE_READ">Quản lý Xe</NavItem>
           <NavItem to="/drivers" icon={Users} required="DRIVER_READ">Quản lý Tài xế</NavItem>
           <NavItem to="/customers" icon={Users} required="CUSTOMER_READ">Khách hàng</NavItem>

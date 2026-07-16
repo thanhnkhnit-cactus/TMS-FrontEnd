@@ -15,6 +15,7 @@ import TripManagement from './pages/TripManagement'
 import Users from './pages/Users'
 import Roles from './pages/Roles'
 import Login from './pages/Login'
+import DeliveryLocations from './pages/DeliveryLocations'
 import LoadingOverlay from './components/LoadingOverlay'
 import { Toaster } from 'react-hot-toast'
 
@@ -64,6 +65,7 @@ function App() {
             <Route path="invoices" element={<Invoices />} />
             <Route path="users" element={<Users />} />
             <Route path="roles" element={<Roles />} />
+            <Route path="locations" element={<DeliveryLocations />} />
           </Route>
 
           <Route path="*" element={<Navigate to="/dashboard" replace />} />

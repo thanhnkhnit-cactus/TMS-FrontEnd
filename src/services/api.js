@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://tms-backend-6zem.onrender.com/api', // Tùy chỉnh baseURL của backend ở đây
+  baseURL: 'http://localhost:8080/api', // Đổi về localhost để test code mới
   headers: {
     'Content-Type': 'application/json',
   },

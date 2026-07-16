@@ -41,9 +41,13 @@ const TripManagement = () => {
   };
 
   const handleSearch = () => {
-    setSearchTrip(searchInput);
-    setTripStatusFilter(tripStatusInput);
-    setTripPage(0);
+    if (tripPage === 0 && searchTrip === searchInput && tripStatusFilter === tripStatusInput) {
+      fetchTrips(0);
+    } else {
+      setSearchTrip(searchInput);
+      setTripStatusFilter(tripStatusInput);
+      setTripPage(0);
+    }
   };
 
   const handleExport = async () => {

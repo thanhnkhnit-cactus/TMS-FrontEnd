@@ -39,8 +39,12 @@ const Customers = () => {
   };
 
   const handleSearch = () => {
-    setPage(0);
-    setSearch(searchInput);
+    if (page === 0 && search === searchInput) {
+      fetchCustomers();
+    } else {
+      setPage(0);
+      setSearch(searchInput);
+    }
   };
 
   const handleInputChange = (e) => {

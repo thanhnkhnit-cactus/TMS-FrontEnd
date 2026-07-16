@@ -10,7 +10,8 @@ const MODULES = [
   { code: 'ROLE', name: 'Vai trò' },
   { code: 'CUSTOMER', name: 'Khách hàng' },
   { code: 'ORDER', name: 'Đơn hàng' },
-  { code: 'TRIP', name: 'Chuyến đi' },
+  { code: 'LOCATION', name: 'Địa điểm' },
+  // { code: 'TRIP', name: 'Chuyến đi' },
   { code: 'VEHICLE', name: 'Phương tiện' },
   { code: 'DRIVER', name: 'Tài xế' },
   { code: 'EXPENSE', name: 'Chi phí' },
@@ -56,8 +57,12 @@ const Roles = () => {
   };
 
   const handleSearch = () => {
-    setPage(0); // Reset về trang 1
-    setSearch(searchInput);
+    if (page === 0 && search === searchInput) {
+      fetchRoles();
+    } else {
+      setPage(0); // Reset về trang 1
+      setSearch(searchInput);
+    }
   };
 
   const openModal = (role = null) => {
